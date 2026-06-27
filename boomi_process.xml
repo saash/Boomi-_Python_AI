@@ -8,12 +8,17 @@
       <Name>Message</Name>
       <MessageText>Hello from Boomi process</MessageText>
     </ProcessShape>
-    <ProcessShape type="STOP" id="3">
+    <ProcessShape type="MESSAGE" id="3">
+      <Name>Message 2</Name>
+      <MessageText>I am vimal</MessageText>
+    </ProcessShape>
+    <ProcessShape type="STOP" id="4">
       <Name>Stop</Name>
     </ProcessShape>
   </ProcessShapes>
   <ProcessFlow>
     <Link from="1" to="2"/>
     <Link from="2" to="3"/>
+    <Link from="3" to="4"/>
   </ProcessFlow>
 </Process>
