@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Process name="SimpleStartMessageStop" type="integration" version="1.0" xmlns="http://www.boomi.com/process">
+  <ProcessShapes>
+    <ProcessShape type="START" id="1">
+      <Name>Start</Name>
+    </ProcessShape>
+    <ProcessShape type="MESSAGE" id="2">
+      <Name>Message</Name>
+      <MessageText>Hello from Boomi process</MessageText>
+    </ProcessShape>
+    <ProcessShape type="STOP" id="3">
+      <Name>Stop</Name>
+    </ProcessShape>
+  </ProcessShapes>
+  <ProcessFlow>
+    <Link from="1" to="2"/>
+    <Link from="2" to="3"/>
+  </ProcessFlow>
+</Process>
