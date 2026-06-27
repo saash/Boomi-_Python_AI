@@ -6,7 +6,7 @@
     </ProcessShape>
     <ProcessShape type="MESSAGE" id="2">
       <Name>Message</Name>
-      <MessageText>Hello from Boomi process</MessageText>
+      <MessageText>Hi Adarsh</MessageText>
     </ProcessShape>
     <ProcessShape type="STOP" id="3">
       <Name>Stop</Name>
